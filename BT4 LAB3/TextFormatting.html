@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Text Formatting</title>
+  <style>
+    body {
+      margin: 18px 24px;
+      background: #ffffff;
+      font-family: "Times New Roman", Times, serif;
+      color: #000000;
+    }
+
+    h1 {
+      margin: 0 0 28px;
+      text-align: center;
+      font-size: 46px;
+      font-weight: 700;
+      color: #1bf8ff;
+      letter-spacing: 0.4px;
+    }
+
+    .line {
+      margin: 0 0 18px;
+      font-size: 22.5px;
+      line-height: 1.32;
+    }
+
+    .line.technical {
+      margin-top: 30px;
+      margin-bottom: 24px;
+    }
+
+    .lbl {
+      color: #0000ff;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .desc {
+      font-style: italic;
+      color: #000000;
+    }
+
+    .formula {
+      color: #ff1aff;
+      font-size: 23px;
+    }
+
+    .formula sub,
+    .formula sup {
+      font-size: 72%;
+      line-height: 0;
+    }
+
+    .print-label {
+      color: #ff7a00;
+      font-size: 22.5px;
+    }
+
+    pre.code-block {
+      margin: 0;
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 18.5px;
+      line-height: 1.66;
+      color: #000000;
+      white-space: pre;
+    }
+
+    .c-red {
+      color: #ff2414;
+    }
+  </style>
+</head>
+<body>
+  <h1>Text Formatting</h1>
+
+  <p class="line">
+    <span class="lbl">Chemical:</span>
+    <span class="desc">Axit Sunfuric:</span>
+    <span class="formula">H<sub>2</sub>SO<sub>4</sub></span>
+  </p>
+
+  <p class="line">
+    <span class="lbl">Mathematic:</span>
+    <span class="desc">Equation:</span>
+    <span class="formula">ax<sup>2</sup> + bx + c = 0</span>
+  </p>
+
+  <p class="line technical">
+    <span class="lbl">Technical:</span>
+    <span class="print-label">Print result:</span>
+  </p>
+
+  <pre class="code-block"><span class="c-red">int</span> num, res;
+printf(<span class="c-red">"-------TEST THE NUMBER IS EVEN OR ODD----------"</span>);
+printf("\nEnter a number :");
+scanf("<span class="c-red">%d</span>",&amp;num);
+res = num % 2;
+<span class="c-red">if</span> (res == 0)
+    printf("The number is Even");
+<span class="c-red">else</span>
+    printf("The number is Odd");</pre>
+</body>
+</html>
